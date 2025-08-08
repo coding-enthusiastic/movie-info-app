@@ -1,0 +1,15 @@
+# dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+
+# Development
+.vscode/
+.env
+expo-env.d.ts
+nativewind-env.d.ts
+
+# Prettier
+.prettierrc
